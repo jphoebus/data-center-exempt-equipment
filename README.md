@@ -1,6 +1,6 @@
 # What Counts as Exempt Data Center Equipment: A Five-State Comparison
 
-How Pennsylvania, Virginia, Ohio, Maryland, and Georgia define the equipment their data center sales tax exemptions cover, from networking hardware to software and replacement purchases. Current as of October 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, and Georgia define the equipment their data center sales tax exemptions cover, from networking hardware to software and replacement purchases. Current as of January 2027.
 
 **Interactive version:** [jphoebus.github.io/data-center-exempt-equipment](https://jphoebus.github.io/data-center-exempt-equipment/)
 
@@ -19,10 +19,9 @@ Debates over data center sales tax exemptions usually focus on who qualifies and
 
 ## What to watch
 
-- Fall 2026: Pennsylvania's Senate has not acted on the House-passed repeal (HB 2198).
-- After November 3, 2026: Ohio's Substitute HB 646, which would cut new exemptions to 50%, is expected to return.
-- December 15, 2026: Virginia's Joint Subcommittee on Tax Policy reports on its exemption.
-- January 2027: Maryland's governor seeks repeal in the 2027 session.
+- January 5, 2027: Pennsylvania's 2027–28 session begins; repeal would need to be reintroduced.
+- January 13, 2027: Maryland's 2027 session begins, with the governor seeking repeal.
+- January 13, 2027: Virginia's General Assembly convenes; SB 893 would end the exemption on and after July 1, 2027.
 - By December 31, 2031: Georgia's exemption sunsets, after an evaluation required under the state's new rule for large incentives nearing expiration.
 
 The question I expect to shape the next round: as states attach conditions rather than repeal outright, whether the definition of covered equipment becomes the next lever, narrowing what counts rather than ending the exemption.
